@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rysun Git Governance — Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Rysun Git Governance</a>
+      <nav>
+        <a href="#overview">Overview</a>
+        <a href="#features">Features</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Static website demo</p>
+        <h1>Hosted on Amazon S3</h1>
+        <p class="lede">
+          A simple static site for demonstrating S3 website hosting,
+          index documents, and custom error pages.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#overview">Learn more</a>
+          <a class="btn btn-ghost" href="error.html">Preview error page</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="overview" class="section">
+      <div class="container">
+        <h2>Overview</h2>
+        <p>
+          This site is built with plain HTML and CSS so it can be uploaded
+          directly to an S3 bucket and served as a static website. Use
+          <code>index.html</code> as the index document and
+          <code>error.html</code> as the error document in the bucket
+          website configuration.
+        </p>
+      </div>
+    </section>
+
+    <section id="features" class="section section-alt">
+      <div class="container">
+        <h2>What this demo covers</h2>
+        <ul class="feature-list">
+          <li>Index document routing with <code>index.html</code></li>
+          <li>Custom 404 / error document with <code>error.html</code></li>
+          <li>Shared styling via <code>style.css</code></li>
+          <li>Ready for S3 static website hosting</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Rysun Git Governance &mdash; S3 static website demo</p>
+    </div>
+  </footer>
+</body>
+</html>
